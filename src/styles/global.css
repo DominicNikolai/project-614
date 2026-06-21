@@ -15,10 +15,10 @@ svg {
   position: fixed;
   left: -50%;
   top: -40%;
-/*   left: 0;
+  /*   left: 0;
   top: 0; */
   width: 250vw;
-  opacity: 0
+  opacity: 0;
 }
 
 svg * {
@@ -76,12 +76,15 @@ h1 {
   position: fixed;
   top: 0;
   z-index: 999;
-  display:flex;align-items:center;justify-content:center;min-height:100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
   flex-direction: column;
   width: 100%;
 }
 
 .end p {
   font-size: 1.5rem;
-  transform: translateX(-5px)
+  transform: translateX(-5px);
 }
